@@ -1,0 +1,139 @@
+{
+  "resumes": [
+    {
+      "name": "ammu",
+      "location": "",
+      "jobTitle": "Product Manager",
+      "email": "",
+      "contactNumber": "",
+      "linkedIn": "",
+      "gitHub": "",
+      "degree": "",
+      "college": "",
+      "year": "",
+      "skills": [
+        "Product Strategy",
+        "Market Research",
+        "Roadmap Planning",
+        "Stakeholder Management",
+        "Agile Methodology",
+        "User Story Creation",
+        "Product Lifecycle Management",
+        "Data Analysis",
+        "Leadership",
+        "Communication"
+      ],
+      "summary": "Product manager skilled in defining product strategies, managing product roadmaps, and delivering solutions that meet user and business needs.",
+      "id": 2
+    },
+    {
+      "name": "mnk",
+      "location": "",
+      "jobTitle": "React Developer",
+      "email": "",
+      "contactNumber": "",
+      "linkedIn": "",
+      "gitHub": "",
+      "degree": "",
+      "college": "",
+      "year": "",
+      "skills": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "React Hooks",
+        "Redux",
+        "Component Lifecycle",
+        "API Integration",
+        "State Management",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "React developer with strong knowledge of component-based architecture, React hooks, and state management. Experienced in building fast, dynamic, and responsive web applications.",
+      "id": 4
+    },
+    {
+      "name": "shreya",
+      "location": "",
+      "jobTitle": "Business Analyst",
+      "email": "",
+      "contactNumber": "",
+      "linkedIn": "",
+      "gitHub": "",
+      "degree": "",
+      "college": "",
+      "year": "",
+      "skills": [
+        "Requirement Gathering",
+        "Business Process Analysis",
+        "Data Analysis",
+        "Stakeholder Communication",
+        "Documentation",
+        "Process Improvement",
+        "SQL",
+        "Agile Methodology",
+        "Problem Solving",
+        "Reporting"
+      ],
+      "summary": "Business analyst experienced in analyzing business processes, gathering requirements, and providing data-driven insights to support strategic decision-making.",
+      "id": 5
+    },
+    {
+      "name": "akshay",
+      "location": "",
+      "jobTitle": "Data Analyst",
+      "email": "",
+      "contactNumber": "",
+      "linkedIn": "",
+      "gitHub": "",
+      "degree": "",
+      "college": "",
+      "year": "",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 6
+    }
+  ],
+  "history": [
+    {
+      "name": "akshay",
+      "location": "",
+      "jobTitle": "Data Analyst",
+      "email": "",
+      "contactNumber": "",
+      "linkedIn": "",
+      "gitHub": "",
+      "degree": "",
+      "college": "",
+      "year": "",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 1795684343785,
+      "resumeId": 6,
+      "formatedDate": "26/11/2026,2:42:22 pm",
+      "imageURL": "https://res.cloudinary.com/mf4c146n/image/upload/v1795684342/gqeco7cmhxmoclz1cesy.png"
+    }
+  ]
+}
